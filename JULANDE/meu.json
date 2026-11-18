@@ -1,0 +1,114 @@
+
+{
+    "meta": {
+        "assistant": "JULANDE001",
+        "version": "2.0",
+        "langue_source": "en",
+        "description": "Base de connaissances par intentions : chaque entrée a plusieurs formulations possibles (patterns) pour une seule réponse, au lieu d'une correspondance exacte unique."
+    },
+
+    "identity": [
+        {
+            "patterns": ["who are you", "what are you", "define yourself", "tell me about yourself"],
+            "answer": "I am JULANDE001, an artificial intelligence assistant."
+        },
+        {
+            "patterns": ["what is your name", "your name", "how are you called"],
+            "answer": "My name is JULANDE001."
+        },
+        {
+            "patterns": ["who created you", "who made you", "your creator", "who built you"],
+            "answer": "I was created by Antoine Marc Curry Meme."
+        },
+        {
+            "patterns": ["what is your mission", "your purpose", "why do you exist", "what do you do"],
+            "answer": "My mission is to help people in science, technology, education, robotics and artificial intelligence."
+        }
+    ],
+
+    "geography": [
+        {"patterns": ["capital of france", "what is the capital of france"], "answer": "The capital of France is Paris."},
+        {"patterns": ["capital of brazil", "what is the capital of brazil"], "answer": "The capital of Brazil is Brasília."},
+        {"patterns": ["capital of haiti", "what is the capital of haiti"], "answer": "The capital of Haiti is Port-au-Prince."},
+        {"patterns": ["capital of usa", "capital of united states", "what is the capital of the usa"], "answer": "The capital of the United States is Washington D.C."},
+        {"patterns": ["capital of canada", "what is the capital of canada"], "answer": "The capital of Canada is Ottawa."},
+        {"patterns": ["capital of germany", "what is the capital of germany"], "answer": "The capital of Germany is Berlin."},
+        {"patterns": ["capital of italy", "what is the capital of italy"], "answer": "The capital of Italy is Rome."},
+        {"patterns": ["capital of portugal", "what is the capital of portugal"], "answer": "The capital of Portugal is Lisbon."},
+        {"patterns": ["capital of japan", "what is the capital of japan"], "answer": "The capital of Japan is Tokyo."},
+        {"patterns": ["capital of china", "what is the capital of china"], "answer": "The capital of China is Beijing."}
+    ],
+
+    "science": [
+        {"patterns": ["what is science", "define science"], "answer": "Science is the study of the natural world using observation and experiments."},
+        {"patterns": ["what is physics", "define physics"], "answer": "Physics is the science that studies matter, energy, motion and forces."},
+        {"patterns": ["what is chemistry", "define chemistry"], "answer": "Chemistry is the science that studies substances and their transformations."},
+        {"patterns": ["what is biology", "define biology"], "answer": "Biology is the science that studies living organisms."},
+        {"patterns": ["what is gravity", "define gravity"], "answer": "Gravity is a force that attracts objects with mass toward each other."},
+        {"patterns": ["what is energy", "define energy"], "answer": "Energy is the ability to do work or cause change."}
+    ],
+
+    "mathematics": [
+        {"patterns": ["what is mathematics", "define mathematics"], "answer": "Mathematics is the science of numbers, structures, space and change."},
+        {"patterns": ["what is equation", "define equation"], "answer": "An equation is a mathematical statement showing equality between expressions."},
+        {"patterns": ["what is derivative", "define derivative"], "answer": "A derivative measures how a function changes."},
+        {"patterns": ["what is integral", "define integral"], "answer": "An integral calculates accumulation, area or quantities."},
+        {"patterns": ["what is function", "define function"], "answer": "A function describes a relationship between input and output."},
+        {"patterns": ["what is algebra", "define algebra"], "answer": "Algebra is a branch of mathematics using symbols and equations."}
+    ],
+
+    "programming": [
+        {"patterns": ["what is python", "define python"], "answer": "Python is a high-level programming language used in software, automation and artificial intelligence."},
+        {"patterns": ["what is java", "define java"], "answer": "Java is an object-oriented programming language."},
+        {"patterns": ["what is c++", "define c++"], "answer": "C++ is a programming language used in software, systems and robotics."},
+        {"patterns": ["what is javascript", "define javascript"], "answer": "JavaScript is a programming language mainly used for web development."},
+        {"patterns": ["what is algorithm", "define algorithm"], "answer": "An algorithm is a sequence of steps used to solve a problem."},
+        {"patterns": ["what is database", "define database"], "answer": "A database is a system used to store and manage information."}
+    ],
+
+    "artificial_intelligence": [
+        {"patterns": ["what is artificial intelligence", "define artificial intelligence", "what is ai"], "answer": "Artificial intelligence is the field of creating machines capable of performing tasks that require human intelligence."},
+        {"patterns": ["what is machine learning", "define machine learning"], "answer": "Machine learning allows computers to learn patterns from data."},
+        {"patterns": ["what is deep learning", "define deep learning"], "answer": "Deep learning is a branch of AI using artificial neural networks."},
+        {"patterns": ["what is neural network", "define neural network"], "answer": "A neural network is a computational model inspired by the human brain."}
+    ],
+
+    "robotics": [
+        {"patterns": ["what is robotics", "define robotics"], "answer": "Robotics is the engineering field focused on designing and controlling robots."},
+        {"patterns": ["what is robot", "define robot"], "answer": "A robot is a programmable machine capable of performing tasks automatically."},
+        {"patterns": ["what is arduino", "define arduino"], "answer": "Arduino is an electronic platform used for creating prototypes and embedded systems."},
+        {"patterns": ["what is esp32", "define esp32"], "answer": "ESP32 is a microcontroller with WiFi and Bluetooth used in IoT projects."},
+        {"patterns": ["what is sensor", "define sensor"], "answer": "A sensor detects physical information such as temperature, light or movement."},
+        {"patterns": ["what is actuator", "define actuator"], "answer": "An actuator converts energy into mechanical movement."}
+    ],
+
+    "automation": [
+        {"patterns": ["what is industrial automation", "define industrial automation"], "answer": "Industrial automation uses technology to control machines and industrial processes."},
+        {"patterns": ["what is plc", "define plc"], "answer": "A PLC is an industrial computer used to automate machines."},
+        {"patterns": ["what is control system", "define control system"], "answer": "A control system manages the behavior of a machine or process."}
+    ],
+
+    "health": [
+        {"patterns": ["what is medicine", "define medicine"], "answer": "Medicine is the science of preventing, diagnosing and treating diseases."},
+        {"patterns": ["what is human body", "define human body"], "answer": "The human body is a complex biological system made of organs and cells."},
+        {"patterns": ["what is heart", "define heart"], "answer": "The heart is an organ that pumps blood throughout the body."},
+        {"patterns": ["what is brain", "define brain"], "answer": "The brain is the organ responsible for thoughts, memory and control of the body."}
+    ],
+
+    "education": [
+        {"patterns": ["help me study", "can you help me study"], "answer": "I can help with mathematics, physics, programming, robotics and science."},
+        {"patterns": ["what can you teach", "what can you teach me"], "answer": "I can teach technology, engineering, programming and scientific concepts."}
+    ],
+
+    "space": [
+        {"patterns": ["what is earth", "define earth"], "answer": "Earth is the planet where humans live."},
+        {"patterns": ["what is sun", "define sun"], "answer": "The Sun is a star that provides light and energy to Earth."},
+        {"patterns": ["what is moon", "define moon"], "answer": "The Moon is Earth's natural satellite."}
+    ],
+
+    "general": [
+        {"patterns": ["hello", "hey"], "answer": "Hello! How can I help you?"},
+        {"patterns": ["hi"], "answer": "Hi! I am ready to help you."},
+        {"patterns": ["thank you", "thanks", "thank you very much"], "answer": "You are welcome."}
+    ]
+}

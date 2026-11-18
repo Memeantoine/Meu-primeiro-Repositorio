@@ -1,0 +1,23 @@
+# ==========================================================
+# requirements.txt — JULANDE001
+# ==========================================================
+# Installation :
+#   pip install -r requirements.txt
+#   python -m spacy download en_core_web_sm
+#
+# (le modèle spaCy n'est pas un package PyPI classique, il se télécharge
+# à part avec la commande ci-dessus — voir la note en bas de fichier)
+
+pyttsx3
+deep-translator
+langdetect
+duckduckgo-search
+SpeechRecognition
+spacy
+PyAudio
+
+# ----------------------------------------------------------
+# Modèle de langue spaCy (anglais) — requis par comprehension.py
+# ----------------------------------------------------------
+# Ne s'installe pas via pip install -r : lance séparément après ce fichier :
+#   python -m spacy download en_core_web_sm
